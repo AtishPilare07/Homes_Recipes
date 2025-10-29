@@ -1,0 +1,40 @@
+*{margin:0;
+padding:0;}
+#box1{height:1000px;
+width: 1500px;
+background-image:url(https://images.pexels.com/photos/315998/pexels-photo-315998.jpeg?cs=srgb&dl=pexels-pixabay-315998.jpg&fm=jpg);
+background-size: cover;
+}
+#top{font-weight: 700;
+display: flex;
+position: relative;
+top: 20px;}
+#icon i{margin-left: 40px;}
+.home{text-decoration: none;
+margin-left: 10px;}
+.about{text-decoration: none;
+    margin-left: 100px;}
+.desert{text-decoration: none;margin-left: 100px;}
+.appertizer{text-decoration: none;margin-left: 100px;}
+.pasta{text-decoration: none;margin-left: 100px;}
+.salad{text-decoration: none;margin-left: 100px;}
+.pizza{text-decoration: none;margin-left: 100px;}
+.burger{text-decoration: none;margin-left: 100px;}
+
+.option{background-color:rgb(138, 138, 189);
+border: none;margin-left: 50px;}
+#center{display: flex;
+justify-content: center;
+position: relative;
+top: 150px;
+color: rgb(19, 19, 87)}
+#end{display:flex;
+justify-content:space-evenly;
+
+position: relative;
+top:250px;
+font-weight: 700;
+color: rgb(19, 19, 87);}
+
+
+
